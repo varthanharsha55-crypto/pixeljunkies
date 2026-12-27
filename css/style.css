@@ -402,3 +402,10 @@ input:focus,textarea:focus,select:focus{outline:0;border-color:var(--p);box-shad
 @media(max-width:360px){#close{right:10px;font-size:14px;padding:8px 12px}}
 /* phone browser toolbars must not cover the bottom of the hero */
 @supports(height:100svh){.stage{height:100svh}}
+
+/* stacked hero: the drawing gets exactly the room left above the words */
+@media(max-width:800px),(max-aspect-ratio:3/2){
+ .hero .art{top:calc(64px * var(--fade,1));bottom:calc(var(--ch,44%) * var(--fade,1))}
+ .hero .art svg{height:100%;margin:0}
+}
+@media(orientation:landscape) and (max-height:500px){.hero .art{top:0;bottom:0}}
