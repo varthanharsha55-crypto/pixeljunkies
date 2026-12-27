@@ -164,6 +164,7 @@
   if (zoom) {
     var stage = $(".stage", zoom), hero = $(".hero", zoom), slot = $(".slot", zoom), copy = $(".copy", hero), board = $(".board", zoom);
     var shrink = function () {
+      hero.style.setProperty("--ch", copy.offsetHeight + "px");
       var p = Math.max(0, Math.min(1, -zoom.getBoundingClientRect().top / (zoom.offsetHeight - stage.offsetHeight) / .85));
       var e = p * p * (3 - 2 * p), s = stage.getBoundingClientRect(), t = slot.getBoundingClientRect();
       var mix = function (a, b) { return a + (b - a) * e + "px"; };
@@ -181,6 +182,7 @@
       hero.style.setProperty("--fade", Math.max(0, 1 - p * 1.6));
       slot.classList.toggle("done", p === 1);
     };
+    addEventListener("load", shrink); if (document.fonts) document.fonts.ready.then(shrink);
     addEventListener("scroll", shrink, { passive: true }); addEventListener("resize", shrink); shrink();
   }
 
