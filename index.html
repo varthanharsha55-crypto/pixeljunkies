@@ -1,29 +1,136 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<title>Pixel Junkies</title>
+<meta name="claude:search" content="The website of Pixel Junkies, a marketing and martech agency in Chennai. It opens on a 3D red panda in a hoodie and pixel sunglasses who throws ten bright rings, one for each service, then scrolls through five open spots for new customers with the panda on each, services, a wavy ribbon of business types, how a project works, common questions and a contact form. Chunky type in electric blue, cream, pink and yellow.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>pixeljunkies | Web, words and ads by people who like fun</title>
-<meta name="description" content="Web design, web development, copywriting, Meta ads and Google ads from a small team that has fun.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%23ffd100'/%3E%3Cpath d='M2 2h4v3H3v2H2z' fill='%23000'/%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Bangers&family=Lilita+One&family=Pixelify+Sans:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<meta name="description" content="Pixel Junkies is a marketing and martech agency in Chennai. Web design and development, 3D animations, Meta ads, Google ads, content and copy, graphic design, CRM software, video editing and social commercials.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="modulepreload" href="assets/logo.js">
+<link rel="modulepreload" href="assets/intro.js">
 </head>
 <body>
-<main>
-<section class="zoom"><div class="stage">
-<div class="board"><div class="s1"><a class="card" href="work.html" data-cover="0" data-tag="Soggy Socks Co. - concept"></a></div><div class="s2"><a class="card" href="work.html" data-cover="1" data-tag="Banana Bank - concept"></a></div><h2>Featured work</h2><div class="slot"><span class="tag">pixeljunkies crew</span></div><div class="s3"><a class="card" href="work.html" data-cover="3" data-tag="Turbo Tortoise - concept"></a></div><div class="s4"><a class="card" href="work.html" data-cover="5" data-tag="Loud Lemonade - concept"></a></div>
-<a class="more" href="work.html"><span>Want more?</span><i><b></b><b></b></i></a></div>
-<div class="hero"><div class="art" data-office></div><div class="copy"><h1>If it ain't fun<br>we ain't <span class="hl">doin it.</span></h1><p class="lead">A small crew making websites, words and ads, while taking ourselves not very seriously at all.</p></div><button class="pill funbtn">Remove fun</button></div>
-</div></section>
-<section class="scroller" id="capabilities"><div class="stick"><div class="slide"><div><h2>Web Design</h2><p>Sites with a pulse. We design layouts that look sharp, read easy and make people want to poke around.</p><div class="chips"><span class="chip">UI / UX</span><span class="chip">Landing pages</span><span class="chip">Brand feel</span><span class="chip">Prototypes</span></div><a class="pill" href="contact.html">Let's talk</a></div><div class="frame" data-scene="web"></div></div><div class="slide"><div><h2>Web Development</h2><p>We build what we draw. Fast, responsive and sturdy, so nothing falls over when your mum shares the link.</p><div class="chips"><span class="chip">Front end</span><span class="chip">Shopify</span><span class="chip">CMS</span><span class="chip">Speed tune-ups</span></div><a class="pill" href="contact.html">Let's talk</a></div><div class="frame" data-scene="dev"></div></div><div class="slide"><div><h2>Copywriting</h2><p>Words that sound like a human had a good day. No synergy. No leveraging. We promise.</p><div class="chips"><span class="chip">Website copy</span><span class="chip">Ad copy</span><span class="chip">Email</span><span class="chip">Brand voice</span></div><a class="pill" href="contact.html">Let's talk</a></div><div class="frame" data-scene="copy"></div></div><div class="slide"><div><h2>Meta Ads</h2><p>Scroll-stopping creative for Facebook and Instagram, tested, tweaked and reported in plain English.</p><div class="chips"><span class="chip">Creative</span><span class="chip">Targeting</span><span class="chip">A/B tests</span><span class="chip">Retargeting</span></div><a class="pill" href="contact.html">Let's talk</a></div><div class="frame" data-scene="meta"></div></div><div class="slide"><div><h2>Google Ads</h2><p>Show up when people are already looking. We spend your budget like it is our own lunch money.</p><div class="chips"><span class="chip">Search</span><span class="chip">Display</span><span class="chip">YouTube</span><span class="chip">Tracking</span></div><a class="pill" href="contact.html">Let's talk</a></div><div class="frame" data-scene="ads"></div></div><div class="dots"><b></b><b></b><b></b><b></b><b></b></div></div></section>
-<section class="section wrap play"><div class="rise"><h2>Bored?<br>Squash a bug.</h2><p class="lead">Our developers do it all day. Your turn.</p><h3>Score: <span id="score">0</span></h3><p class="note" id="taunt" role="status"></p></div><div class="arena"></div></section>
+<div class="load" aria-hidden="true"></div>
+
+<header class="top"><a class="logo" href="#top" aria-label="Pixel Junkies, back to the top"><i data-logo="small"></i><span>Pixel Junkies</span></a><button id="menu" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span><span>Close</span></button></header>
+<nav id="nav" aria-label="Main" inert><ul class="pages"><li><a href="#top" data-lit="What's Poppin'?">Home</a></li><li><a href="#work" data-lit="Ooh Shiny">Work</a></li><li><a href="#services" data-lit="Take My Money">Services</a></li><li><a href="#about" data-lit="Who Dis?">About</a></li><li><a href="#contact" data-lit="Stalk Us">Contact</a></li></ul><ul class="soon" title="Links to come"><li>Instagram</li><li>LinkedIn</li><li>Behance</li><li>YouTube</li><li>Facebook</li></ul></nav>
+
+<main id="top">
+<section class="hero" data-tone="light">
+ <div class="pin">
+  <div class="shot"><picture><source media="(max-aspect-ratio:95/100)" srcset="assets/hero-phone.webp"><img src="assets/hero.webp" alt=""></picture>
+  <div id="panda"><div class="streaks" aria-hidden="true"></div><div class="rcard" aria-hidden="true"><small></small><h2></h2><p></p></div></div></div>
+  <div class="rline"><p>Hooked on pixels.<br>Yours truly,<br>the Pixel Junkie.</p><span>Got a wild idea? <a href="#contact">Feed my habit.</a></span><button type="button">So cool! Play it again</button></div>
+  <div class="strip"><div class="words"><h1 aria-label="Websites that work.">Websites that <span class="roll" aria-hidden="true"><i>work.</i><i>play.</i><i>sell.</i><i>work.</i></span></h1><p>We design websites, run Google and Meta ads, write the words and build CRM software.</p></div>
+  <div id="rings" class="rings" role="group" aria-label="The panda's ten services"><button type="button" data-a="prev" aria-label="Previous"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2h2v8H2zM10 2v8H8V8H6V7H5V5h1V4h2V2z"/></svg></button><button type="button" data-a="play" class="playing" aria-label="Pause"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="go" d="M3 2h2v1h2v1h2v1h1v2H9v1H7v1H5v1H3z"/><path class="halt" d="M3 2h2v8H3zM7 2h2v8H7z"/></svg></button><button type="button" data-a="next" aria-label="Next"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M8 2h2v8H8zM2 2h2v2h2v1h1v2H6v1H4v2H2z"/></svg></button><span class="spots"></span></div></div>
+ </div>
+</section>
+
+<section class="work" data-tone="dark">
+ <span id="work"></span>
+ <div class="pin">
+  <h2>Work with us</h2>
+  <ul id="tiles"></ul>
+  <a class="more" href="#contact" aria-label="Work with us. It will be fun, I promise!"><span class="pal" aria-hidden="true"><img src="assets/spot-promise.webp" width="600" height="520" alt="" loading="lazy" decoding="async"><canvas width="600" height="520"></canvas></span><b aria-hidden="true">It’ll be fun,<br>I promise!</b></a>
+  <p class="note">We’re new, so all five spots are open. Yours could be the first.</p>
+ </div>
+</section>
+
+<section class="why" id="why" data-tone="dark">
+ <h2 class="big" aria-label="Made to get noticed"><span>Made t<i class="ch ic tgt"><canvas class="stk" data-s="target"></canvas></i> get</span><span>n<i class="ch ic lns"><canvas class="stk" data-s="lens"></canvas></i>t<i class="ch ic pcl"><canvas class="stk" data-s="pencil"></canvas></i>ced</span></h2>
+ <p>A good website has one job at a time. It catches the eye, says something worth reading, and makes the next step obvious. We plan every page around the click that matters to your business.</p>
+ <a class="find" href="#services" tabindex="-1" aria-hidden="true"><span>most dependable agency on the planet</span><canvas class="stk" data-s="search"></canvas></a>
+ <a class="link" href="#services">See what we do</a>
+</section>
+
+<section class="serv" id="services" data-tone="light">
+ <svg class="cut" data-tone="light" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 300V170Q260-40 620 60T1010 262L1180 96 1440 210V300Z"/></svg>
+ <canvas class="peek back" aria-hidden="true"></canvas><canvas class="peek front" aria-hidden="true"></canvas>
+ <div class="intro"><h2>Services</h2><p>Ten things under one roof: ads that bring people in, websites, words and films that win them over, and software that keeps track of every customer.</p></div>
+ <div id="list"></div>
+ <ol class="dots" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ol>
+</section>
+
+<section class="who" id="partners" data-tone="dark">
+ <svg class="cut" data-tone="light" viewBox="0 0 1440 290" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0V288L292 14C560 300 1060 372 1440 150V0Z"/></svg>
+ <canvas class="stk s2" data-s="globe" aria-hidden="true"></canvas>
+ <h2>Partners</h2><p>We want to work with</p>
+ <canvas class="stk s3" data-s="plug" aria-hidden="true"></canvas>
+ <svg class="ribbon" data-tone="light" viewBox="0 0 1440 330" role="img" aria-label="Bakeries, bike shops, clinics, florists, cafés, swim schools, record shops, builders, gyms and salons"><path class="under" d="M0 160Q360 240 720 150T1440 150V330H0Z"/><path class="band" d="M0 50Q360 120 720 40T1440 40V250Q1080 170 720 250T0 260Z"/><defs><path id="r1" d="M-1600 40Q-1200 140-800 40T0 118 Q360 188 720 108T1440 108T2160 108"/><path id="r2" d="M-1600 130Q-1200 230-800 130T0 216Q360 282 720 200T1440 200T2160 200"/></defs><text aria-hidden="true"><textPath href="#r1" id="t1"></textPath></text><text aria-hidden="true"><textPath href="#r2" id="t2"></textPath></text></svg>
+</section>
+
+<section class="team" id="about" data-tone="dark">
+ <h2 class="big" aria-label="Real people behind every page"><span>Real pe<i class="ch nod"></i>ple</span><span>beh<i class="ch swing"></i>nd every page</span></h2>
+ <div class="row"><p>Pixel Junkies is a new agency in Chennai. You talk to the people who do the work. They ask plain questions, show you early versions and tell you when an idea won't help.</p><a class="link w" href="#story">Our story</a></div>
+ <div class="story" id="story">
+  <article class="tale" data-tone="dark"><div class="tc"><div><h3><i>01</i><span>We tried.<br>We failed.<br>A lot.</span></h3><p>We're just a bunch of curious people who tried a lot of things and failed at them. Now we're trying our own luck, with 100% of our effort in this tiny martech business.</p></div><canvas class="stk" data-s="tower" aria-hidden="true"></canvas></div></article>
+  <article class="tale" data-tone="light"><div class="tc"><div><h3><i>02</i><span>If it ain't fun, we ain't doin' it.</span></h3><p>We believe in doing what we love. If the path is a struggle, you can end up hating the place it leads to. So we always, always have fun with what we do.</p></div><canvas class="stk" data-s="disco" aria-hidden="true"></canvas></div></article>
+  <article class="tale" data-tone="light"><div class="tc"><div><h3><i>03</i><span>Now hook us up.</span></h3><p>Like our energy? Hook us up with your next project. We promise 100% of our effort, and sleepless nights until you have what you want.</p><a class="go" href="#contact">Start a project</a></div><canvas class="stk" data-s="coffee" aria-hidden="true"></canvas></div></article>
+ </div>
+ <div class="ride" aria-hidden="true"></div>
+</section>
+
+<section class="how" id="how" data-tone="dark">
+ <svg class="edge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0V60Q360 140 720 70T1440 50V0Z" fill="#ff9df2"/></svg>
+ <canvas class="stk auto" data-s="auto" aria-hidden="true"></canvas>
+ <h2>How a project goes</h2>
+ <ol id="steps"></ol>
+ <p class="eg">The bakery in these pictures is a made-up example.</p>
+</section>
+
+<section class="faq" id="faq" data-tone="light">
+ <svg class="edge" data-tone="dark" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0V96C380 290 900 230 1168 12L1440 196V0Z" fill="#ffc400"/></svg>
+ <h2>Fair questions</h2>
+ <div>
+  <details open><summary>Who have you worked with?</summary><p>Nobody yet. Pixel Junkies is new, and this website is our first project. That is why the spots above are still open, and one of them can be yours.</p></details>
+  <details><summary>What is martech?</summary><p>Marketing technology: the software behind your marketing. For us that means building CRM software, which keeps your enquiries and customers in one place.</p></details>
+  <details><summary>What will it cost?</summary><p>It depends on what you need. We agree the work and the price with you before we start.</p></details>
+  <details><summary>What do you need from me?</summary><p>A chat about your business, your logo and photos if you have them, and quick answers when we show you something.</p></details>
+ </div>
+</section>
+
+<section class="lets" data-tone="dark">
+ <svg class="edge" data-tone="light" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0V120Q360 220 720 110T1440 60V0Z" fill="#3d0a9e"/></svg>
+ <p>Ready to get noticed?</p>
+ <a class="bar2" href="#contact" aria-label="Let's talk"><span class="blocks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="roll2" aria-hidden="true"><i style="--i:0" data-c="L">L</i><i style="--i:1" data-c="e">e</i><i style="--i:2" data-c="t">t</i><i style="--i:3" data-c="’">’</i><i style="--i:4" data-c="s">s</i><i style="--i:5" data-c="&nbsp;">&nbsp;</i><i style="--i:6" data-c="t">t</i><i style="--i:7" data-c="a">a</i><i style="--i:8" data-c="l">l</i><i style="--i:9" data-c="k">k</i><svg viewBox="0 0 10 9"><path d="M0 3h5V0h1v1h1v1h1v1h1v1h1v1H9v1H8v1H7v1H6v1H5V6H0z"/></svg></span></a>
+ <canvas aria-hidden="true"></canvas>
+</section>
+
+<section class="ask" id="contact" data-tone="dark">
+ <canvas class="stk a1" data-s="plane" aria-hidden="true"></canvas><canvas class="stk a3" data-s="ring" aria-hidden="true"></canvas>
+ <div class="say"><h2>Got something<br>in mind?</h2><p>Tell us what you need. A person reads every message.</p><address>Phone: your number<br>Email: your address<br>Chennai, Tamil Nadu</address></div>
+ <form id="ask"><h3>Tell us about it.</h3>
+  <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
+  <label for="mail">Email<input id="mail" name="mail" type="email" autocomplete="email" required></label>
+  <label for="about-you">What do you need help with?<textarea id="about-you" name="about"></textarea></label>
+  <button>Send</button><output id="sent" for="name mail about-you">Preview: this form isn't connected yet.</output></form>
+</section>
 </main>
-<script src="js/art.js"></script>
-<script src="js/office.js"></script>
-<script src="js/main.js"></script>
-<script src="js/studio.js"></script>
-<script src="js/covers.js"></script>
-<script src="js/smooth.js"></script>
+
+<footer data-tone="light"><div class="card">
+ <canvas class="stage" aria-hidden="true"></canvas>
+ <div class="runner" aria-hidden="true"><img src="assets/rockstar.webp" width="1568" height="864" alt="" loading="lazy" decoding="async"></div>
+ <a class="logo" href="#top" aria-label="Pixel Junkies, back to the top"><i data-logo="large"></i><span>Pixel Junkies</span></a>
+ <div class="links"><ul><li><a href="#top">Home</a></li><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+ <ul title="Links to come"><li>Instagram</li><li>LinkedIn</li><li>Behance</li><li>YouTube</li><li>Facebook</li></ul></div>
+ <form id="loop"><h2>Stay in the loop.</h2><p>New work, ideas and things worth sharing.</p><div><input id="loop-mail" type="email" autocomplete="email" placeholder="name@email.com" aria-label="Your email" required><button>Subscribe</button></div><output id="joined" for="loop-mail">Preview: sign-up isn't connected yet.</output></form>
+ <p class="legal">2027 © Pixel Junkies, all rights reserved<span><i> &nbsp;|&nbsp; </i>Privacy policy &amp; Terms</span></p>
+ <a class="badge" href="#top" aria-label="Back to the top"><canvas class="stk" data-s="rocket" aria-hidden="true"></canvas></a>
+</div></footer>
+
+<script type="module" src="assets/logo.js"></script>
+<script type="module" src="assets/page.js"></script>
+<script type="module" src="assets/spots.js"></script>
+<script type="module" src="assets/panda.js"></script>
+<script type="module" src="assets/hero.js"></script>
+<script type="module" src="assets/story.js"></script>
+<script type="module" src="assets/peek.js"></script>
+<script type="module" src="assets/stickers.js"></script>
+<script type="module" src="assets/flow.js"></script>
+<script type="module" src="assets/parade.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),ids=['name','mail','about-you'];
+h?.ready?.(d=>{for(const i of ids)if(d?.[i]&&!$(i).value)$(i).value=d[i]});
+h?.snapshot?.(()=>Object.fromEntries(ids.map(i=>[i,$(i).value])));</script>
 </body>
 </html>
